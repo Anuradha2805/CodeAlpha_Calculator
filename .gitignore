@@ -1,0 +1,19 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+
+# Logs & temporary files
+*.log
+*.tmp
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment & credentials
+.env
+.env.*
+.git-credentials
